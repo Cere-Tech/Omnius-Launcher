@@ -19,6 +19,8 @@ project in its own sub-directory, with unified asset folders —
 
 One desktop icon. That's the whole setup.
 
+![Launcher Screenshot](Launcher-Screenshot.png)
+
 ## Status
 
 Design phase. Part of the Omnius portfolio by CereTech — open source,
